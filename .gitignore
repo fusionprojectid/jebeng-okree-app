@@ -1,0 +1,25 @@
+# Gradle & Build
+.gradle/
+build/
+app/build/
+local.properties
+
+# Keystore & Rahasia (JANGAN PERNAH DI-COMMIT)
+keystore.properties
+*.jks
+*.keystore
+*.jopbak
+
+# IDE
+.idea/
+*.iml
+
+# Referensi & Emulator lokal
+reference/tools/
+reference/decompiled/
+avd/
+app-debug.apk
+dist/
+*.log
+.env*
+app/release.jks

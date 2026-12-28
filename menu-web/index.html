@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Warung Jebeng Okree</title>
+  <meta name="description" content="Daftar menu lengkap Warung Jebeng Okree, Banyuwangi: Menu Nasi, Ayam &amp; Lauk, Soto/Rawon/Kesrut, Seblak &amp; Topping, Minuman Segar, Tradisional, Kopi &amp; Air Mineral." />
+  <link rel="icon" type="image/png" href="assets/jop_header_icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navbar (Clean White Style) -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div id="liveClock" class="live-clock" aria-live="off">
+        <span id="liveTime" class="live-time">--:--:--</span>
+        <span id="liveDate" class="live-date">--</span>
+      </div>
+
+      <a href="#top" class="brand" aria-label="Warung Jebeng Okree">
+        <img src="assets/jop_header_icon.png" alt="Logo Warung Jebeng Okree" class="brand-logo" />
+        <span class="brand-wordmark">Jebeng Okree</span>
+      </a>
+
+      <div class="topbar-actions">
+        <a
+          class="store-link"
+          href="https://maps.app.goo.gl/UkNyoDXrPsZRSgio9"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Jl. Anusapati.28 Gapangan, Lingkungan Cuking Rw., Mojopanggung, Giri, Banyuwangi Regency, East Java 68425"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/>
+          </svg>
+          <span>Banyuwangi</span>
+        </a>
+        <button
+          id="fullscreenBtn"
+          type="button"
+          class="fullscreen-btn"
+          aria-label="Layar Penuh"
+          aria-pressed="false"
+          title="Layar Penuh"
+        >
+          <svg class="icon-enter" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3"/>
+            <path d="M21 8V5a2 2 0 0 0-2-2h-3"/>
+            <path d="M3 16v3a2 2 0 0 0 2 2h3"/>
+            <path d="M16 21h3a2 2 0 0 0 2-2v-3"/>
+          </svg>
+          <svg class="icon-exit" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M8 3v3a2 2 0 0 1-2 2H3"/>
+            <path d="M21 8h-3a2 2 0 0 1-2-2V3"/>
+            <path d="M3 16h3a2 2 0 0 1 2 2v3"/>
+            <path d="M16 21v-3a2 2 0 0 1 2-2h3"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Secondary Sticky Bar: Category Icons + Running Text -->
+  <div class="sticky-subbar">
+    <div class="category-bar" role="region" aria-label="Filter Kategori Menu">
+      <div class="container">
+        <div id="categoryTabs" class="category-tabs" role="tablist"></div>
+      </div>
+    </div>
+
+    <!-- Running Text Ticker: Menu Rekomendasi & Menu Terlaris -->
+    <div class="highlight-ticker" role="region" aria-label="Menu Rekomendasi dan Menu Terlaris">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span class="ticker-badge">Menu Rekomendasi</span>
+        <span class="ticker-item">Nasi Betutu Kampung</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Ayam Bacem Sambal Gami</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Seblak Kerang</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Wedang Jahe Gula Aren</span>
+        <span class="ticker-badge best">Menu Terlaris</span>
+        <span class="ticker-item">Ayam Bacem Goreng</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Nasi + Ayam Bacem Sambal Gami</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Seblak Biasa</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Soto Daging</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Es Dawet</span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span class="ticker-badge">Menu Rekomendasi</span>
+        <span class="ticker-item">Nasi Betutu Kampung</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Ayam Bacem Sambal Gami</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Seblak Kerang</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Wedang Jahe Gula Aren</span>
+        <span class="ticker-badge best">Menu Terlaris</span>
+        <span class="ticker-item">Ayam Bacem Goreng</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Nasi + Ayam Bacem Sambal Gami</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Seblak Biasa</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Soto Daging</span>
+        <span class="ticker-sep">&bull;</span>
+        <span class="ticker-item">Es Dawet</span>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="top" class="main-content">
+    <div class="container" id="menu">
+      <div class="section-head">
+        <h1 id="activeCategoryTitle" class="section-title">Semua Menu</h1>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Cari menu favorit..." autocomplete="off" />
+          <button id="clearSearchBtn" type="button" class="search-clear" aria-label="Hapus pencarian" hidden>&times;</button>
+        </div>
+      </div>
+
+      <!-- Seblak Info Strip -->
+      <section id="seblak-info" class="seblak-strip" aria-label="Pilihan Rasa dan Level Seblak">
+        <div class="seblak-strip-badge">Info Seblak</div>
+        <p class="seblak-strip-text">
+          <strong>Rasa:</strong> Pedas Manis &bull; Pedas Gurih &bull; Goreng
+          <span class="sep">|</span>
+          <strong>Level:</strong> Lvl 1 (Gratis) &bull; Lvl 2 (+Rp1.000) &bull; Lvl 3 (+Rp2.000)
+        </p>
+      </section>
+
+      <!-- Large Thumbnail Menu Grid (Display Only) -->
+      <div id="menuContainer" class="menu-sections" aria-live="polite"></div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <p class="empty-title">Menu tidak ditemukan</p>
+        <p class="empty-sub">Coba kata kunci lain atau pilih kategori <strong>Semua</strong>.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Clean 2-Column Footer (Info Left, Map Embed Right) -->
+  <footer id="kontak" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <div class="footer-brand-row">
+          <img src="assets/jop_header_icon.png" alt="Logo Warung Jebeng Okree" class="footer-logo" />
+          <div>
+            <p class="footer-name">Warung Jebeng Okree</p>
+            <p class="footer-addr">
+              <a href="https://maps.app.goo.gl/UkNyoDXrPsZRSgio9" target="_blank" rel="noopener noreferrer" class="addr-link">
+                Jl. Anusapati 28 Gapangan, Banyuwangi Regency, East Java 68425
+              </a>
+            </p>
+          </div>
+        </div>
+        <div class="footer-social">
+          <a href="https://wa.me/6281252454186" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="WhatsApp">
+            <img src="assets/ic_social_wa.png" alt="" />
+            <span>+62 812-5245-4186</span>
+          </a>
+          <img src="assets/ic_social_ig.png" alt="Instagram" class="social-dot" />
+          <img src="assets/ic_social_fb.png" alt="Facebook" class="social-dot" />
+          <img src="assets/ic_social_tt.png" alt="TikTok" class="social-dot" />
+          <img src="assets/ic_social_yt.png" alt="YouTube" class="social-dot" />
+        </div>
+        <p class="footer-note">Harga dapat berubah sewaktu-waktu. Terima kasih telah berkunjung!</p>
+      </div>
+
+      <div class="footer-map-wrap">
+        <iframe
+          class="footer-map"
+          title="Lokasi Warung Jebeng Okree di Google Maps"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7897.617062697201!2d114.34522137770998!3d-8.222001199999992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd145ebd36629b5%3A0x51b3f792f1ca4366!2sWarung%20Jebeng%20Okree!5e0!3m2!1sen!2sus!4v1798444556685!5m2!1sen!2sus"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <a
+          class="footer-map-link"
+          href="https://maps.app.goo.gl/UkNyoDXrPsZRSgio9"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Buka di Google Maps &rarr;
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-dev">Create with ❤️ by AI (Angga-Indra)</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top & WhatsApp Info Button -->
+  <div class="fab-stack">
+    <button id="scrollTopBtn" type="button" class="fab-top" aria-label="Kembali ke atas" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m18 15-6-6-6 6"/>
+      </svg>
+    </button>
+    <a class="fab-order" href="https://wa.me/6281252454186?text=Halo%20Warung%20Jebeng%20Okree%2C%20saya%20mau%20tanya%20menu." target="_blank" rel="noopener noreferrer">
+      <img src="assets/ic_social_wa.png" alt="" class="fab-wa-icon" />
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Welcome Popup (Auto-closes in 30 seconds) -->
+  <dialog id="welcomeDialog" class="welcome-dialog" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <img src="assets/jop_header_icon.png" alt="Logo Warung Jebeng Okree" class="welcome-logo" />
+      <p class="welcome-kicker">Selamat Datang di</p>
+      <h2 id="welcomeTitle" class="welcome-title">Warung Jebeng Okree</h2>
+      <p class="welcome-msg">Silahkan memilih menu favorit Anda.</p>
+      <button id="welcomeCloseBtn" type="button" class="welcome-btn">Lihat Menu</button>
+      <p class="welcome-timer">Menutup otomatis dalam <span id="welcomeCountdown">30</span> detik</p>
+      <div class="welcome-progress" aria-hidden="true">
+        <div id="welcomeProgressBar" class="welcome-progress-bar"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native HTML5 <dialog> Detail Menu Popup with Large Animated Outer Arrows -->
+  <dialog id="detailDialog" class="detail-dialog" aria-labelledby="detailTitle">
+    <div class="detail-stage">
+      <button id="detailPrevOverlayBtn" type="button" class="detail-outer-nav prev" aria-label="Menu Sebelumnya">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+
+      <div class="detail-card">
+        <div class="detail-media-wrap">
+          <div id="detailMedia" class="detail-media"></div>
+        </div>
+        <div class="detail-content">
+          <div class="detail-meta-row">
+            <div id="detailCategory" class="detail-cat"></div>
+            <div id="detailCounter" class="detail-counter"></div>
+          </div>
+          <h2 id="detailTitle" class="detail-title"></h2>
+          <p id="detailDesc" class="detail-desc" hidden></p>
+          <div id="detailPrice" class="detail-price"></div>
+          <div id="detailExtra" class="detail-extra" hidden></div>
+          <button id="detailCloseBottomBtn" type="button" class="btn-close-bottom full">Tutup</button>
+        </div>
+      </div>
+
+      <button id="detailNextOverlayBtn" type="button" class="detail-outer-nav next" aria-label="Menu Berikutnya">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
